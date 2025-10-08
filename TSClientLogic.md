@@ -1,0 +1,1 @@
+I think Solana has chosen to use Typescript for most of its Client side developmet because Typescript offers the dynamic functions of Javascript with added static type safety which reduces errors in handling sensitive solana programs.
